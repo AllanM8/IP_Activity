@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Tokyo Table</title>
+    <style>
+        fieldset {
+            width: 500px; /* Adjust the width as needed */
+            padding: 30px; /* Adjust the padding as needed */
+            margin: 0 auto; /* Center align the fieldset */
+        }
+        img {
+            display: block;
+            margin: 0 auto 10px; /* Center align the images and add some margin below */
+        }
+        label {
+            width: 100%;
+        }
+    </style>
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <center>
+        <h1>Tokyo Table Restaurant</h1>
+        <h3>Food Menu</h3>
+    </center>
+    <form action="payment.html" method="get">
+        <fieldset>
+            <div style="text-align: bottom;">
+                <img src="burger.jpeg" alt="Cheeseburger" height="120" width="200">
+            </div>
+            <legend><strong>Appetizer</strong></legend>
+            <input type="checkbox" id="burger">
+            <label for="burger">Cheeseburger &nbsp;&nbsp;&nbsp; Rs.90</label><br>
+            <input type="checkbox" id="burger" name="Appetizer">
+            <label for="burger">Chickenburger &nbsp;&nbsp;&nbsp; Rs.70</label><br>
+            <input type="checkbox" id="sandwich" name="Appetizer">
+            <label for="sandwich">Toast Sandwich &nbsp;&nbsp;&nbsp; Rs.50</label><br>
+            <input type="checkbox" id="sandwich" name="Appetizer">
+            <label for="sandwich">Cheese Sandwich &nbsp;&nbsp;&nbsp; Rs.60</label><br>
+            <input type="checkbox" id="pasta" name="Appetizer">
+            <label for="pasta">Pasta &nbsp;&nbsp;&nbsp; Rs.85</label><br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><strong>Main Course</strong></legend>
+            <div style="text-align: bottom;">
+                <img src="biryani.jpg" alt="Cheeseburger" height="120" width="200">
+            </div>
+            <input type="checkbox" id="biryani" name="Main_Course">
+            <label for="biryani">Chicken Biryani &nbsp;&nbsp;&nbsp; Rs.120</label><br>
+            <input type="checkbox" id="paneer" name="Main_Course">
+            <label for="paneer">Palak Paneer &nbsp;&nbsp;&nbsp; Rs.70</label><br>
+            <input type="checkbox" id="gravy" name="Main_Course">
+            <label for="gravy">Kolhapuri Chicken &nbsp;&nbsp;&nbsp; Rs.100</label><br>
+            <input type="checkbox" id="noodles" name="Main_Course">
+            <label for="noodles">Schezwan Noodles &nbsp;&nbsp;&nbsp; Rs.110</label><br>
+            <input type="checkbox" id="gravy" name="Main_Course">
+            <label for="gravy">Butter Chicken &nbsp;&nbsp;&nbsp; Rs.180</label><br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend><strong>Beverages</strong></legend>
+            <div style="text-align: bottom;">
+                <img src="coffee.jpg" alt="Cheeseburger" height="120" width="200">
+            </div>
+            <input type="checkbox" id="drinks" name="Beverages">
+            <label for="drinks">CocaCola/Pepsi &nbsp;&nbsp;&nbsp; Rs.20</label><br>
+            <input type="checkbox" id="drinks" name="Beverages">
+            <label for="drinks">Iced tea &nbsp;&nbsp;&nbsp; Rs.40</label><br>
+            <input type="checkbox" id="drinks" name="Beverages">
+            <label for="drinks">Coffee &nbsp;&nbsp;&nbsp; Rs.30</label><br>
+            <input type="checkbox" id="drinks" name="Beverages">
+            <label for="drinks">Tea &nbsp;&nbsp;&nbsp; Rs.20</label><br>
+        </fieldset>
+        <br>
+        <center>
+            <input type="submit" value="Order">
+            <button>Check out</button>
+        </center>
+    </form>
+</body>
+</html>

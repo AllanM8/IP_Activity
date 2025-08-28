@@ -1,0 +1,73 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.dropdown-container {
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 16px;
+    margin-right: 10px;
+    color: #555;
+}
+
+/* Styling Dropdowns */
+.styled-dropdown {
+    width: 100%;
+    max-width: 300px;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s ease-in-out;
+    background-color: #fff;
+}
+
+/* Hover Effect */
+.styled-dropdown:hover, 
+.styled-dropdown:focus {
+    border-color: #007BFF;
+}
+
+/* Disabled Dropdown */
+.styled-dropdown:disabled {
+    background-color: #f4f4f4;
+    cursor: not-allowed;
+}
+
+/* Styling the Select Option */
+.styled-dropdown option {
+    padding: 10px;
+}
+
+/* Responsive Layout */
+@media (max-width: 600px) {
+    .container {
+        padding: 10px;
+    }
+    
+    .styled-dropdown {
+        max-width: 100%;
+    }
+}

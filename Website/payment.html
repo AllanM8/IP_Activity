@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment</title>
+    <style>
+        fieldset {
+            width: 500px; /* Adjust the width as needed */
+            padding: 30px; /* Adjust the padding as needed */
+            margin: 0 auto; /* Center align the fieldset */
+        }
+        img {
+            display: block;
+            margin: 0 auto 10px; /* Center align the images and add some margin below */
+        }
+        label {
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h2>Invoice</h2>
+    </center>
+    <form action="#">
+        <fieldset>
+            <legend>Customer Information</legend>
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="fname" required><br><br>
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" name="lname" required><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="phone">Mobile No.:</label>
+            <input type="tel" id="phone" pattern="[0-9]{10}" required><br><br>
+            <label for="address">Address:</label>
+            <textarea name="" rows="5" cols="45" id="address"></textarea>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Bill</legend>
+            <p>Total: Rs.200</p>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Mode of Payment:</legend>
+            <input type="radio" id="cod" name="payment" value="cod">
+            <label for="cod">Cash On Delivery(COD)</label><br>
+            <input type="radio" id="online" name="payment" value="online">
+            <label for="online">Online</label><br><br>
+            <input type="submit" id="online" name="payment" value="Pay">
+        </fieldset>
+    </form>
+</body>
+</html>
